@@ -1,6 +1,13 @@
 # Ein kleines WLED-Licht für den Adventskalender
 
-![Das fertige Adventskalender-Licht](docs/images/lampe-leuchtend.jpg)
+<p>
+  <img src="docs/images/lampe-leuchtend.jpg"
+       alt="Das fertige Adventskalender-Licht"
+       width="48%">
+  <img src="docs/WLED_Kurzanleitung_aktuell.png"
+       alt="Anleitung"
+       width="48%">
+</p>
 
 Ein kleines Licht aus dem Adventskalender, das auch nach Weihnachten seinen Platz findet: auf dem Schreibtisch, im Regal oder als farbiger Hinweis im Smart Home. Im schwarzen Gehäuse steckt ein ESP32-C3 mit WLED. Ein kurzer **SK6812-RGBW-LED-Streifen mit fünf LEDs** beleuchtet die strukturierte Diffusorkappe; über den Taster oder das Handy lassen sich Lichtstimmungen auswählen.
 
