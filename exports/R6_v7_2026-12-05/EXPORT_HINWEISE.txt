@@ -1,0 +1,37 @@
+CAD-EXPORT – 5. Dezember 2026
+
+Quelle: Wuerfel_R6_Dritte_Deckkappe (~recovered), zugehörige Fusion-Version 7.
+Exportiert wurde der aktuell geöffnete Wiederherstellungsstand mit seinen ungespeicherten Änderungen.
+Das ursprüngliche Fusion-Dokument wurde durch den Export nicht als neue Cloud-Version gespeichert.
+
+INHALT
+Fusion/: vier Einzelteile und komplette Baugruppe als F3D.
+STEP/: dieselben vier Einzelteile und komplette Baugruppe als STEP.
+Komplettdateien enthalten ESP- und Tasterreferenzen (insgesamt 9 Körper).
+Diese Elektronikreferenzen werden nicht gedruckt.
+
+01_Base: Base_R4_Bodensockel.
+02_Kappe_Diffusor: Kappe_R4_Innenkontakt.
+03_Deckkappe_mit_Druckstift: Deckkappe_R9_Buendig_45Grad.
+04_Zusatzkoerper_Body1: unbenannter Innenkörper direkt unter der Dokumentwurzel.
+
+Die komplette F3D-Datei erhält die Konstruktionshistorie mit 352 Timeline-Einträgen und 105 Benutzerparametern.
+Die ersten drei Einzel-F3D-Dateien enthalten ihre exportierte Bauteilhistorie.
+04_Zusatzkoerper_Body1 ist eine unabhängige Volumenkopie ohne Parameterhistorie.
+
+PRÜFUNG
+Alle 10 Dateien erneut in Fusion importiert.
+Einzelteile: jeweils 1 geschlossener Volumenkörper; Baugruppe: 9 geschlossene Volumenkörper.
+F3D: Geometrievergleich ohne gemessene Unterschiede.
+STEP: maximale gemessene Bounding-Box-Abweichung ca. 0,00654 mm; maximaler relativer Volumenunterschied ca. 0,216 %.
+Das ist ein dokumentierter Unterschied des STEP-Austauschs, kein Nachweis identischer Flächengeometrie.
+Details und SHA-256-Prüfsummen stehen in PRUEFBERICHT.json.
+
+Im Quellmodell ist Chamfer2 mit Feature-Status 4 und leerem Meldungstext markiert.
+Ein Slicer- oder physischer Drucktest wurde mit diesen Exporten noch nicht durchgeführt.
+
+PROJEKTANGABEN
+Fünf SK6812-LEDs (vom Nutzer bestätigt).
+Unter 3 € als Entwicklungsziel nur für Elektronik.
+Eigene Daten: CC BY 4.0; GrabCAD-Referenzmodell separat behandeln.
+GitHub: neues öffentliches Repository adventskalender-wled-2026 vom Nutzer gewünscht.

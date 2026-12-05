@@ -1,0 +1,28 @@
+TITEL
+Adventskalender-Licht – kompakte WLED-Lampe mit ESP32-C3 und 5 SK6812-LEDs
+
+BESCHREIBUNGSENTWURF
+Für meinen Adventskalender wollte ich 24 kleine, zeitlose Lampen bauen. Das Ziel war, die Elektronik pro Lampe unter 3 € zu halten. Gehäusematerial, USB-Kabel, Netzteil, Versand und Werkzeug gehören nicht zu diesem Kostenziel. Eine nachgewiesene Preisaufstellung wird noch ergänzt.
+
+In der Lampe stecken ein ESP32-C3 Super Mini, fünf SK6812-LEDs und ein kleiner Taster. WLED übernimmt die Lichtsteuerung. Das gedruckte Gehäuse besteht aus einer Base, einer Diffusorkappe, einer Deckkappe mit Druckstift und einem zusätzlichen Innenkörper.
+
+Das Projekt entstand mit Unterstützung von ChatGPT und MCP. Ich habe die Anforderungen und die Gestaltung vorgegeben; über die Fusion-MCP-Schnittstelle wurden Entwürfe erstellt, geprüft und schrittweise angepasst. So sind unter anderem verschiedene Tasteraufnahmen, Führungen und Deckelvarianten entstanden.
+
+Zusätzlich zu den Druckdaten sollen die bearbeitbaren Fusion-Dateien und STEP-Dateien verfügbar sein. Die komplette Baugruppe enthält Elektronikreferenzen zur Einbaukontrolle. Diese werden nicht mitgedruckt. Das ESP-Referenzmodell stammt von GrabCAD:
+https://grabcad.com/library/esp32-c3-super-mini-3
+
+Meine eigenen CAD-, Druck- und Dokumentationsdaten veröffentliche ich unter CC BY 4.0: Änderungen und kommerzielle Nutzung sind mit Namensnennung unter den Lizenzbedingungen erlaubt. Fremdmaterial behält seine eigenen Rechte und Bedingungen.
+
+GITHUB
+Repository-Name: adventskalender-wled-2026
+Der endgültige Repository-Link wird nach dem Anlegen ergänzt.
+
+VOR DEM MAKERWORLD-UPLOAD ZU ERGÄNZEN
+- Aktuelle STL-Dateien und erfolgreich geprüftes 3MF-Profil.
+- Fotos des realen Drucks und der fertigen Lampe.
+- Material und Druckeinstellungen pro Bauteil, Druckzeit und Filamentgewicht.
+- Montagebilder, Tastertyp, bestätigte Verdrahtung und WLED-Einstellungen.
+- Elektronik-Stückpreise.
+- Aktuellen Status von Chamfer2 im Quellmodell klären.
+
+Dieses Dokument ist ein vorbereiteter Beschreibungstext, noch kein veröffentlichter MakerWorld-Eintrag.
