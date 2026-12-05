@@ -1,0 +1,89 @@
+{
+  "source_sha256": "844118e00448ad4ed977b66af78df677842cdf25044c7d8193f55a103ef9ba78",
+  "correction": {
+    "sparse_infill_filament": {
+      "before": "1 (PETG)",
+      "after": "0 (object filament)"
+    }
+  },
+  "stl": [
+    {
+      "file": "druck/STL/03_Deckkappe_mit_Druckstift.stl",
+      "triangles": 8408,
+      "closed_edges": true,
+      "bounds_mm": [
+        48.51268379999999,
+        48.51268379999999,
+        35.8626843
+      ],
+      "sha256": "baa9f0f9a7c561d6ede00f69983329cb5bfc603d8a0aa848e5f2a602ba3cfa5e"
+    },
+    {
+      "file": "druck/STL/04_Mitte_ESP_Abdeckung.stl",
+      "triangles": 18736,
+      "closed_edges": true,
+      "bounds_mm": [
+        46.21268460000002,
+        46.21268459999999,
+        11.49999905
+      ],
+      "sha256": "b1802d1458eda6752bdaa605f3e8af0ecfeb8ec713a9fe1a45e08099f5c24e3a"
+    },
+    {
+      "file": "druck/STL/01_Base.stl",
+      "triangles": 14480,
+      "closed_edges": true,
+      "bounds_mm": [
+        48.51268379999999,
+        48.51268379999999,
+        24.2999992
+      ],
+      "sha256": "798a8321eaffef1175743b93e77da3ccfde2aa9016090b9fbf86896b9c22b7bd"
+    },
+    {
+      "file": "druck/STL/02_Diffusor.stl",
+      "triangles": 45238,
+      "closed_edges": true,
+      "bounds_mm": [
+        48.76735497758017,
+        48.75511615125917,
+        27.550213903266435
+      ],
+      "sha256": "2a9093d8cf36b0c905da47bce7d7df3e261f201aa342c196fd6c75bd6851e34f"
+    }
+  ],
+  "slicer": {
+    "application": "Bambu Studio 02.09.02.62",
+    "return_code": 0,
+    "plates": [
+      {
+        "plate": 1,
+        "warning": "",
+        "filament_changes": 0,
+        "filaments": [
+          {
+            "filament_id": "GFA01",
+            "id": 3,
+            "main_used_g": 22.33721160888672,
+            "total_used_g": 22.33721160888672
+          }
+        ],
+        "estimated_seconds": 2330.888671875
+      },
+      {
+        "plate": 2,
+        "warning": "",
+        "filament_changes": 0,
+        "filaments": [
+          {
+            "filament_id": "GFG01",
+            "id": 1,
+            "main_used_g": 4.293536186218262,
+            "total_used_g": 4.293536186218262
+          }
+        ],
+        "estimated_seconds": 1750.5025634765625
+      }
+    ]
+  }
+}

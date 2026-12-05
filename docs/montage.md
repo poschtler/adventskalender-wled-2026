@@ -1,24 +1,40 @@
-# Montage und Inbetriebnahme – Arbeitsstand
+# Die Lampe zusammenbauen
 
-Die CAD-Geometrie ist exportiert. Diese Anleitung wird mit Fotos und den Daten des tatsächlich gebauten Exemplars ergänzt.
+Die Lampe besteht aus vier Druckteilen: unten die Base mit USB-C-Zugang, darin die Elektronik und ihre innere Abdeckung „Mitte“, darüber der Diffusor und oben der schwarze Deckel mit Druckstift.
 
-1. Base, Diffusorkappe, Deckkappe mit Druckstift und den zusätzlichen Innenkörper zunächst auf ihre Zuordnung und Passung prüfen.
-2. ESP32-C3 Super Mini in der vorgesehenen Aufnahme positionieren. USB-C-Zugang freihalten.
-3. Den Taster in die vorgesehene Halterung einsetzen. Mechanische Betätigung, Rückstellung und Freigängigkeit vor dem Fixieren prüfen.
-4. Fünf SK6812-LEDs passend im Gehäuse anordnen. Leiterbahnen und Lötstellen isolieren; Bewegungsweg des Tasters freihalten.
-5. Verdrahtung anhand des tatsächlich verwendeten Boards dokumentieren: LED-Versorgung, gemeinsame Masse, Datenleitung und Tasteranschlüsse. Konkrete GPIO-Nummern sind noch nicht bestätigt.
-6. Passende WLED-Firmware für ESP32-C3 installieren, LED-Anzahl 5 und den tatsächlich verbauten LED-Typ einstellen. Strombegrenzung passend zur Versorgung konfigurieren.
-7. Tasterfunktion testen und Gehäuse schließen. Fotos des Innenaufbaus und eines erfolgreichen Drucks ergänzen.
+![Geöffnete Lampe mit Elektronik](images/innenaufbau.jpg)
 
-## Bereits bekannte Druckerausstattung
+## Teile vorbereiten
 
-Vom Projekturheber genannt: Bambu Lab P1S, 0,4-mm-ObXidian-Düse und Bambu PLA Matte Schwarz für das Gehäuse. Material und Einstellungen für den Diffusor des aktuellen Modells sowie Schichtdicke, Stützen, Ausrichtung, Druckdauer und Filamentgewicht sind noch zu dokumentieren.
+Benötigt werden ein ESP32-C3 Super Mini mit 4 MB Flash, ein kurzer SK6812-RGBW-Streifen mit **fünf LEDs**, ein kleiner Taster sowie Anschlussdraht und Lötmaterial. Die genaue Artikelnummer des Tasters und die Weiß-Farbtemperatur des Streifens sind noch nicht dokumentiert. Die CAD-Referenz des Tasters ist 6 × 6 mm groß.
 
-## Noch benötigt
+1. Die vier Gehäuseteile drucken. Grate an den Aufnahmen und Kontaktflächen entfernen und die Teile zunächst lose zusammenstecken.
+2. Controller und Taster in ihre Aufnahmen einsetzen. Der USB-C-Anschluss muss durch die Öffnung erreichbar bleiben. Vor dem Fixieren prüfen, ob der Druckstift den Taster trifft und der Deckel anschließend zurückfedert.
+3. Den LED-Streifen im Innenraum anordnen. Den Streifen nur an seinen vorgesehenen Schnittmarken auf fünf LEDs kürzen. Pfeilrichtung und DIN-Seite beachten.
 
-- Fotos der fertigen Lampe, leuchtend und ausgeschaltet, sowie des offenen Innenaufbaus.
-- Exakte Typbezeichnung des Tasters, tatsächliche GPIO-Belegung und WLED-Version.
-- Farbtemperatur bzw. genaue Variante des SK6812-Streifens.
-- Elektronikpreise und Bezugsquellen für Controller, fünf LEDs, Taster und Verdrahtung.
-- Eindeutiger Name und Montageposition des unbenannten Innenkörpers „Body1“.
-- Erfolgreich gedrucktes und geprüftes 3MF-Profil für den aktuellen Modellstand.
+![Der kurze Streifen mit fünf LEDs im Gehäuse](images/led-streifen-fuenf-leds.jpg)
+
+## Verdrahtung
+
+Der [Anschlussplan](../elektronik/README.md) zeigt alle Verbindungen.
+
+| Verbindung | Anschluss |
+| --- | --- |
+| Streifen +5 V | 5-V-Versorgung des Controllers |
+| Streifen GND | Controller GND |
+| Streifen DIN | Controller GPIO3 |
+| Taster, erster Kontakt | Controller GPIO4 |
+| Taster, zweiter Kontakt | Controller GND |
+
+Die Versorgung vor dem Löten trennen. Die 5-V- und GND-Markierungen am konkreten Board prüfen; 5 V nicht an den 3,3-V-Anschluss legen. Lötstellen isolieren und Leitungen so verlegen, dass sie weder gequetscht werden noch den Druckstift blockieren. Controller und LED-Streifen benötigen eine gemeinsame Masse. Der interne Pull-up für den Taster ist in der WLED-Konfiguration aktiviert.
+
+## Einrichten und schließen
+
+1. Die [WLED-Einrichtung](../wled/README.md) durchführen. Im Projektprofil sind SK6812 RGBW, fünf LEDs, GPIO3 und GPIO4 eingestellt.
+2. Vor dem Schließen alle LEDs, die Weißfunktion und die Tasteraktionen prüfen. Der konfigurierte Stromgrenzwert von 850 mA muss zur verwendeten USB-Versorgung passen.
+3. Die innere Abdeckung einsetzen und den Diffusor mit dem Deckel zusammensetzen. Den Druckstift sorgfältig führen und nicht seitlich belasten.
+4. Noch einmal testen, dass der Deckel den Taster zuverlässig betätigt und selbstständig freigibt.
+
+![Deckel, Druckstift und Gehäuseaufnahmen](images/deckel-und-druckstift.jpg)
+
+Die Fotos zeigen eine gebaute Lampe aus dem Projekt. Die neu zusammengestellte Master-Datei wurde im Slicer geprüft; ein erneuter physischer Probedruck dieses Profils ist noch nicht bestätigt.
