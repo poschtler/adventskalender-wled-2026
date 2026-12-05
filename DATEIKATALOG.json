@@ -49,11 +49,6 @@
       "sha256": "5b5d9d6f299c96976a61d63575cf03611a47d777f0715adda11b2905107824be"
     },
     {
-      "path": "cad/.DS_Store",
-      "bytes": 10244,
-      "sha256": "5dbd1c6e7122979ad5b273824b9d4f4c2f064d4f300ee4316d096b3f4f1f6c0c"
-    },
-    {
       "path": "cad/Fusion/01_Base.f3d",
       "bytes": 1242086,
       "sha256": "2e20809dcb462341c2c69a8db47406eb32d6059c9b18d252e668339a958032a8"
@@ -102,11 +97,6 @@
       "path": "cad/STEP/Adventskalender_R6_v7_Komplett_mit_Referenzen.step",
       "bytes": 1953849,
       "sha256": "09cc3d79d901fb66b166a6b3955425958978e95ce1c68fbbc5dbbf4b10e10a37"
-    },
-    {
-      "path": "docs/.DS_Store",
-      "bytes": 6148,
-      "sha256": "f7e8a220ab711572ef77216d905e038505345b48d6463a6b6a0add941c304388"
     },
     {
       "path": "docs/WLED_Kurzanleitung_aktuell.png",
