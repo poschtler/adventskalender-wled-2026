@@ -1,0 +1,26 @@
+{
+  "release": "v16.0.1",
+  "commit": "29b389df1c1aaec6ff53aea742d17063b985906c",
+  "source_repository": "https://github.com/wled/WLED",
+  "license": "EUPL-1.2-or-later",
+  "files": [
+    {
+      "file": "firmware/WLED_16.0.1_ESP32-C3.bin",
+      "source_url": "https://github.com/wled/WLED/releases/download/v16.0.1/WLED_16.0.1_ESP32-C3.bin",
+      "sha256": "58960172b3fbb16106a90250d0cc4a7f4735a9a083f751a64bc2019ddb5a254c",
+      "bytes": 1270064
+    },
+    {
+      "file": "upstream/WLED-v16.0.1-source.zip",
+      "source_url": "https://codeload.github.com/wled/WLED/zip/29b389df1c1aaec6ff53aea742d17063b985906c",
+      "sha256": "136309afb82d5734ec61ee072c5bc860fe1b60ed3bfd8653c2e5629afc275546",
+      "bytes": 12316155
+    },
+    {
+      "file": "upstream/LICENSE-WLED.txt",
+      "source_url": "https://raw.githubusercontent.com/wled/WLED/29b389df1c1aaec6ff53aea742d17063b985906c/LICENSE",
+      "sha256": "3154727a66bfa8a3ece1be140cde998746d8501b47d6d63a7f4f6d248009a18b",
+      "bytes": 13948
+    }
+  ]
+}

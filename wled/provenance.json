@@ -1,0 +1,37 @@
+{
+  "firmware_reported_version": "16.0.1",
+  "source": "Aktives LittleFS-Dateisystem der lokal vorhandenen Master-Sicherungen",
+  "public_config_allowlist": [
+    "rev",
+    "vid",
+    "hw.led",
+    "hw.btn",
+    "light",
+    "def"
+  ],
+  "network_and_security_sections_included": false,
+  "profiles": [
+    {
+      "file": "config-sk6812-rgbw.json",
+      "led_count": 5,
+      "led_gpio": 3,
+      "button_gpio": 4,
+      "button_macros": [
+        101,
+        102,
+        3
+      ]
+    },
+    {
+      "file": "config-ws2812b.json",
+      "led_count": 5,
+      "led_gpio": 3,
+      "button_gpio": 4,
+      "button_macros": [
+        101,
+        102,
+        3
+      ]
+    }
+  ]
+}

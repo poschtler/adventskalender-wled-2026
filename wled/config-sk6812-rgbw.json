@@ -1,0 +1,84 @@
+{
+  "rev": [
+    1,
+    0
+  ],
+  "vid": 2606300,
+  "light": {
+    "scale-bri": 100,
+    "pal-mode": 0,
+    "aseg": false,
+    "gc": {
+      "bri": 1,
+      "col": 2.2,
+      "val": 2.2
+    },
+    "tr": {
+      "dur": 8,
+      "rpc": 5,
+      "hrp": true
+    },
+    "nl": {
+      "mode": 1,
+      "dur": 60,
+      "tbri": 0,
+      "macro": 0
+    }
+  },
+  "def": {
+    "ps": 0,
+    "on": true,
+    "bri": 128
+  },
+  "hw": {
+    "led": {
+      "total": 5,
+      "maxpwr": 850,
+      "cct": false,
+      "cr": false,
+      "ic": false,
+      "cb": 0,
+      "fps": 60,
+      "rgbwm": 255,
+      "ins": [
+        {
+          "start": 0,
+          "len": 5,
+          "pin": [
+            3
+          ],
+          "order": 0,
+          "rev": false,
+          "skip": 0,
+          "type": 30,
+          "ref": false,
+          "rgbwm": 0,
+          "freq": 0,
+          "maxpwr": 0,
+          "ledma": 55,
+          "drv": 0,
+          "text": ""
+        }
+      ]
+    },
+    "btn": {
+      "max": 32,
+      "pull": true,
+      "ins": [
+        {
+          "type": 2,
+          "pin": [
+            4
+          ],
+          "macros": [
+            101,
+            102,
+            3
+          ]
+        }
+      ],
+      "tt": 32,
+      "mqtt": false
+    }
+  }
+}
