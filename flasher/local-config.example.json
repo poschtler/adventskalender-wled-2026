@@ -1,0 +1,7 @@
+{
+  "protected_macs": [],
+  "profiles": {
+    "1": {"image": "images/wled-master-esp32c3-4mb.bin", "sha256": "HIER_SHA256_DER_EIGENEN_4MB_SICHERUNG"},
+    "2": {"image": "images/wled-master-ws2812b-esp32c3-4mb.bin", "sha256": "HIER_SHA256_DER_EIGENEN_4MB_SICHERUNG"}
+  }
+}
