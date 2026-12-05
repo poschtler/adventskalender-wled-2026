@@ -1,0 +1,299 @@
+{
+  "revision": "2026-12-05-1",
+  "github": "https://github.com/poschtler/adventskalender-wled-2026",
+  "makerworld": "https://makerworld.com/de/models/3753369-wled-light-esp32-c3#profileId-4319032",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 232,
+      "sha256": "67ca04d84ed646714b4a39673d427524a68ac514d74f5bfdefc2b70f2b3d7629"
+    },
+    {
+      "path": "3d_print/Advenskalender_Master.3mf",
+      "bytes": 1157741,
+      "sha256": "844118e00448ad4ed977b66af78df677842cdf25044c7d8193f55a103ef9ba78"
+    },
+    {
+      "path": "3d_print/Body1 + Body1 15 + Body1 3 + Body1 4 + Body1 5 + Body1 6 + Body1 7 + Body1 8 + Body1 9 + Body1 10....3mf",
+      "bytes": 2810763,
+      "sha256": "bef19baf33bb3c3de727dd4cad0ee34c2a57641847c08d8b53531fbf125f4328"
+    },
+    {
+      "path": "3d_print/Mitte.3mf",
+      "bytes": 161996,
+      "sha256": "d95efdb8d94e8f5bc30d5c5dfca69decd39a12a577c74b8947be64d0ff5714a9"
+    },
+    {
+      "path": "3d_print/Wuerfel_R6_Dritte_Deckkappe (v7~recovered) + Wuerfel_R6_Dritte_Deckkappe (v7~recovered) 1 + Wuerf....3mf",
+      "bytes": 1910215,
+      "sha256": "ee4b34649b1c67202485a41b063f0dc8aa01f09e4f833bbf73d7e755372fc84d"
+    },
+    {
+      "path": "3d_print/Wuerfel_R6_Dritte_Deckkappe (v7~recovered) 2 + Wuerfel_R6_Dritte_Deckkappe (v7~recovered) 5 + Wue....3mf",
+      "bytes": 264063,
+      "sha256": "5f4755b855a68360a970d0e986649e19f4f6db8b7767c42348729e9eb50c015f"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 578,
+      "sha256": "2d8fdee10228e46b2f1793c582029e03c32922167a0241d7dd7f5b861d9cfe7a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4865,
+      "sha256": "69a5cfde0e5b74ab8adf3850afdec5e2c3aa95f88814e1b6cee4081482296480"
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "bytes": 1309,
+      "sha256": "5b5d9d6f299c96976a61d63575cf03611a47d777f0715adda11b2905107824be"
+    },
+    {
+      "path": "cad/.DS_Store",
+      "bytes": 10244,
+      "sha256": "5dbd1c6e7122979ad5b273824b9d4f4c2f064d4f300ee4316d096b3f4f1f6c0c"
+    },
+    {
+      "path": "cad/Fusion/01_Base.f3d",
+      "bytes": 1242086,
+      "sha256": "2e20809dcb462341c2c69a8db47406eb32d6059c9b18d252e668339a958032a8"
+    },
+    {
+      "path": "cad/Fusion/02_Kappe_Diffusor.f3d",
+      "bytes": 753895,
+      "sha256": "5763c0603e81017f91f8d2e45dcf297417458ba489264ef38b167b7f6cfdc073"
+    },
+    {
+      "path": "cad/Fusion/03_Deckkappe_mit_Druckstift.f3d",
+      "bytes": 237976,
+      "sha256": "58f33556b4383d125517a9be015cfe2aee2893014bbcde263aee68000aac4cea"
+    },
+    {
+      "path": "cad/Fusion/04_Zusatzkoerper_Body1.f3d",
+      "bytes": 153633,
+      "sha256": "53f69be99b37a879e77589551806e875ccf62610ea199f13c60ebea5a580060e"
+    },
+    {
+      "path": "cad/Fusion/Adventskalender_R6_v7_Komplett_mit_Referenzen.f3d",
+      "bytes": 2636241,
+      "sha256": "6982c664b74c6f8fb0ed8ddf5d5ce15c5e6a7f2788a7668fd3a2bbc79b2c7435"
+    },
+    {
+      "path": "cad/STEP/01_Base.step",
+      "bytes": 620102,
+      "sha256": "4a60f3ae5a22c9274f799f19350dfe7cfb7c23ba1fa5387f95c3caa878519a44"
+    },
+    {
+      "path": "cad/STEP/02_Kappe_Diffusor.step",
+      "bytes": 859191,
+      "sha256": "e9b02738e2b34cc7b91f6806282b9798019ed0bcd82c8620e8f932b2133cef5c"
+    },
+    {
+      "path": "cad/STEP/03_Deckkappe_mit_Druckstift.step",
+      "bytes": 64023,
+      "sha256": "3de9aa7eb4586bc4fa547558847c89bf1e3794b942ec6bb014842b7200f461e2"
+    },
+    {
+      "path": "cad/STEP/04_Zusatzkoerper_Body1.step",
+      "bytes": 187082,
+      "sha256": "f9806d8d6b916d1afe4924ca3085af3ddbfdfb69905df262eab04cdc61f5dcf5"
+    },
+    {
+      "path": "cad/STEP/Adventskalender_R6_v7_Komplett_mit_Referenzen.step",
+      "bytes": 1953849,
+      "sha256": "09cc3d79d901fb66b166a6b3955425958978e95ce1c68fbbc5dbbf4b10e10a37"
+    },
+    {
+      "path": "docs/.DS_Store",
+      "bytes": 6148,
+      "sha256": "f7e8a220ab711572ef77216d905e038505345b48d6463a6b6a0add941c304388"
+    },
+    {
+      "path": "docs/WLED_Kurzanleitung_aktuell.png",
+      "bytes": 2112790,
+      "sha256": "3eaab532df38fefb911c0105e732885012dcbfe2ce5cd8be0939b72c7589b795"
+    },
+    {
+      "path": "docs/bedienung.md",
+      "bytes": 1481,
+      "sha256": "3350fdc5656689f39c57f769ef1f4ed8884547be13a5d1d755c84ae1f7c1231e"
+    },
+    {
+      "path": "docs/cad-pruefung.json",
+      "bytes": 4886,
+      "sha256": "300bd686aa2d729bacf43cfcfd3f1691aeb6bde39614959bb0b6a5f581c9e9d8"
+    },
+    {
+      "path": "docs/druck-pruefung.json",
+      "bytes": 2243,
+      "sha256": "8005f83dcec2bcc30846348f8c9bd7a00042d3aa1cf3a1f3b721edee0b3a4bb1"
+    },
+    {
+      "path": "docs/images/deckel-und-druckstift.jpg",
+      "bytes": 2614177,
+      "sha256": "e0ef7632cb915237f07cdd81a971aa4e5bd0018ecf8faffeb2e7f9d11b752b9e"
+    },
+    {
+      "path": "docs/images/innenaufbau.jpg",
+      "bytes": 1857504,
+      "sha256": "dcd199371b1e5124fc7c095e29847b14b8508f56bd1bdb014770ee991488155e"
+    },
+    {
+      "path": "docs/images/lampe-leuchtend.jpg",
+      "bytes": 2207891,
+      "sha256": "7a16edee87d7f5bea45683eef8e0319a9e373f0880d8885410df90ebdbde918f"
+    },
+    {
+      "path": "docs/images/led-streifen-fuenf-leds.jpg",
+      "bytes": 2073193,
+      "sha256": "d8c21d8d0a41eccfd74aebc4fb9cbce82906d5bf3a7bce2feaaabbe7aa30aba7"
+    },
+    {
+      "path": "docs/montage.md",
+      "bytes": 2833,
+      "sha256": "4da785ff6e5390c9041174a715400a2ee9a9efdf35d61d78780ca6d191425b1f"
+    },
+    {
+      "path": "druck/Advenskalender_Master_korrigiert.3mf",
+      "bytes": 1187668,
+      "sha256": "09f4835e265f7a6e6887f9f975038603c5ae93c86f65d33251d29551f88a853a"
+    },
+    {
+      "path": "druck/README.md",
+      "bytes": 2186,
+      "sha256": "4aef5f7944f582bd0f803c7151a3c0bf67758d1005442e737c328faa2e3372fe"
+    },
+    {
+      "path": "druck/STL/01_Base.stl",
+      "bytes": 724084,
+      "sha256": "798a8321eaffef1175743b93e77da3ccfde2aa9016090b9fbf86896b9c22b7bd"
+    },
+    {
+      "path": "druck/STL/02_Diffusor.stl",
+      "bytes": 2261984,
+      "sha256": "2a9093d8cf36b0c905da47bce7d7df3e261f201aa342c196fd6c75bd6851e34f"
+    },
+    {
+      "path": "druck/STL/03_Deckkappe_mit_Druckstift.stl",
+      "bytes": 420484,
+      "sha256": "baa9f0f9a7c561d6ede00f69983329cb5bfc603d8a0aa848e5f2a602ba3cfa5e"
+    },
+    {
+      "path": "druck/STL/04_Mitte_ESP_Abdeckung.stl",
+      "bytes": 936884,
+      "sha256": "b1802d1458eda6752bdaa605f3e8af0ecfeb8ec713a9fe1a45e08099f5c24e3a"
+    },
+    {
+      "path": "elektronik/README.md",
+      "bytes": 1437,
+      "sha256": "21ea5700b0a8cb1772ea42fee8b9b3d5421d52cf7949ad20098fc179e5deb9fe"
+    },
+    {
+      "path": "elektronik/anschlussplan.png",
+      "bytes": 118270,
+      "sha256": "7721d15243a84dbf3cc70e86c9fafc0f667b22400eb411f814a91ea6ea516cc0"
+    },
+    {
+      "path": "elektronik/anschlussplan.svg",
+      "bytes": 3816,
+      "sha256": "3ca9124b20ea5a1aebeb974984aa9c6cc3ae5931ba708ed607d6280f0c306a7b"
+    },
+    {
+      "path": "flasher/README.md",
+      "bytes": 2840,
+      "sha256": "d13d7bb619eea42f3e0c9c4eeb2d08ae7f9e93e63aed66b3dd2a999426938b5f"
+    },
+    {
+      "path": "flasher/WLED-SK6812-flashen.command",
+      "bytes": 169,
+      "sha256": "3ad888c2674b43b8d55d2e00d4d3f8803c1d024a9d52d3900e4d0f48823ef86a"
+    },
+    {
+      "path": "flasher/WLED-WS2812B-flashen.command",
+      "bytes": 169,
+      "sha256": "5f78a696cb23639108f711922fe4cd60c6636fc1add42af9281748468a04eede"
+    },
+    {
+      "path": "flasher/WLED-flashen.command",
+      "bytes": 167,
+      "sha256": "6d4b671580e178f76f46ae02fbff2ee0d0f2b1501654d6c33f65a45410dcc26a"
+    },
+    {
+      "path": "flasher/local-config.example.json",
+      "bytes": 273,
+      "sha256": "4d91f8cd2c8fd2aa0da22d6f834ed1897576f34bd944db2bcfa1cce3a7d0552f"
+    },
+    {
+      "path": "flasher/test_wled_flashen.py",
+      "bytes": 3230,
+      "sha256": "52a255d75738fbb8e986655b780d4e20abfac7a49ac2a4131eaed2f350fa8c1f"
+    },
+    {
+      "path": "flasher/wled-flashen.py",
+      "bytes": 4783,
+      "sha256": "09cc503c04a0922cca4ab8137cbd50c0393dbcb15b020ee0c7c430c327a0456f"
+    },
+    {
+      "path": "pakete/README.md",
+      "bytes": 764,
+      "sha256": "ef81c03284c3210f809480cd4d22e029ea3607c8cff06826900999ceb0ad655c"
+    },
+    {
+      "path": "projekt-info.json",
+      "bytes": 821,
+      "sha256": "694cbef4b3bcfb147772fac01cbe4fab8f72a7d58cea9f90312442a4063e8c99"
+    },
+    {
+      "path": "wled/README.md",
+      "bytes": 4057,
+      "sha256": "30c41a48273002c3cbe68feb18cfcc3eaad6cdc4ff553e08ba548165f0315ba5"
+    },
+    {
+      "path": "wled/config-sk6812-rgbw.json",
+      "bytes": 1256,
+      "sha256": "99f4b010153b313f663d76ca266d96df031d939bb895c3300337d5eff6a133ee"
+    },
+    {
+      "path": "wled/config-ws2812b.json",
+      "bytes": 1256,
+      "sha256": "b41c670969375154f97ac687dbee1be6de1537e263b6f4d2f92e39c7a1541ad5"
+    },
+    {
+      "path": "wled/firmware/WLED_16.0.1_ESP32-C3.bin",
+      "bytes": 1270064,
+      "sha256": "58960172b3fbb16106a90250d0cc4a7f4735a9a083f751a64bc2019ddb5a254c"
+    },
+    {
+      "path": "wled/presets.json",
+      "bytes": 26881,
+      "sha256": "99b1d7336759c83c450e0ab5a4cbb4aedefa36712d8edb6a3c9875b6bec98ae3"
+    },
+    {
+      "path": "wled/provenance.json",
+      "bytes": 685,
+      "sha256": "88acb9e9f606a9403e11653ba4888cc3ef687a5e39e38b4227f6adbda3aa9054"
+    },
+    {
+      "path": "wled/upstream/LICENSE-WLED.txt",
+      "bytes": 13948,
+      "sha256": "3154727a66bfa8a3ece1be140cde998746d8501b47d6d63a7f4f6d248009a18b"
+    },
+    {
+      "path": "wled/upstream/WLED-v16.0.1-source.zip",
+      "bytes": 12316155,
+      "sha256": "136309afb82d5734ec61ee072c5bc860fe1b60ed3bfd8653c2e5629afc275546"
+    },
+    {
+      "path": "wled/upstream.lock.json",
+      "bytes": 1017,
+      "sha256": "b72840165f83db30cb0a607468a61aa80ee81e0177a5f4b20df7abd178573b29"
+    }
+  ],
+  "checks": {
+    "flasher_unit_tests": 5,
+    "private_user_credential_matches": 0,
+    "official_wled_file_hashes_verified": 3,
+    "cad_roundtrip_files_verified": 10,
+    "split_print_profiles_included": false
+  }
+}

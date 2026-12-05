@@ -19,4 +19,4 @@ Laut Projekturheber dienten diese Lampen als Inspiration; ihre Geometrie wurde n
 
 WLED: https://github.com/wled/WLED
 
-WLED bleibt ein eigenständiges Drittprojekt mit eigener Lizenz. Private vollständige Flash-Abbilder aus der Serienfertigung sind kein Bestandteil dieses Repositories.
+Die unveränderte Firmware und der vollständige Quellcode von WLED 16.0.1 sind unter `wled/` enthalten. Es gilt EUPL 1.2 oder später, siehe `wled/upstream/LICENSE-WLED.txt`; Herkunft und Prüfsummen stehen in `wled/upstream.lock.json`. Private vollständige Flash-Abbilder aus der Serienfertigung sind kein Bestandteil dieses Repositories.

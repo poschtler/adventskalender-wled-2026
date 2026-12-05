@@ -1,52 +1,54 @@
-# Adventskalender-Licht mit ESP32-C3 und WLED
+# Ein kleines WLED-Licht für den Adventskalender
 
-Eine kleine, schlichte WLAN-Lampe als Geschenk für einen Adventskalender. Geplant waren 24 einzelne Lampen. Das Gehäuse entstand in Autodesk Fusion mit Unterstützung von ChatGPT und MCP: Entwürfe wurden besprochen, Geometrie über die Fusion-Schnittstelle erstellt und angepasst und verschiedene Taster- und Deckelvarianten ausprobiert.
+![Das fertige Adventskalender-Licht](docs/images/lampe-leuchtend.jpg)
 
-**Kostenziel: unter 3 € Elektronik pro Lampe.** Druckmaterial, USB-Kabel, Netzteil, Versand und Werkzeug sind in dieser Angabe nicht enthalten. Eine belegte Einzelkostenaufstellung wird noch ergänzt; die Zahl ist bisher ein Entwicklungsziel.
+Ein kleines Licht aus dem Adventskalender, das auch nach Weihnachten seinen Platz findet: auf dem Schreibtisch, im Regal oder als farbiger Hinweis im Smart Home. Im schwarzen Gehäuse steckt ein ESP32-C3 mit WLED. Ein kurzer **SK6812-RGBW-LED-Streifen mit fünf LEDs** beleuchtet die strukturierte Diffusorkappe; über den Taster oder das Handy lassen sich Lichtstimmungen auswählen.
 
-## Komponenten
+Die Idee war, 24 kleine Lampen als Geschenke zu bauen und die Elektronik auf **unter 3 € pro Lampe** zu bringen. Das ist das Kostenziel für Controller, LED-Streifen, Taster und Verdrahtung. Druckmaterial, USB-Kabel, Netzteil, Versand und Werkzeug kommen dazu; eine belegte Kostenaufstellung liegt noch nicht vor.
 
-- 1 × ESP32-C3 Super Mini mit USB-C.
-- 5 × SK6812-LEDs; im Projektverlauf ist die RGBW-Variante dokumentiert.
-- 1 × kleiner Taster; das CAD enthält eine 6 × 6-mm-Referenz mit nach unten gerichteten Beinchen.
-- Anschlussdraht und Lötmaterial.
-- Gedruckte Base, Diffusorkappe, Deckkappe mit Druckstift und ein zusätzlicher Innenkörper.
-- WLED als vorhandene Firmware. Dieses Projekt ist keine eigene WLED-Firmware.
+Entstanden ist das Gehäuse in Autodesk Fusion, gemeinsam mit ChatGPT und der Fusion-MCP-Schnittstelle. Aus der ersten Idee wurden mehrere Varianten für Sockel, Diffusor, Deckel und Tasterbetätigung. Der Deckel überträgt den Tastendruck über einen integrierten Druckstift auf den Taster im Inneren. Hier liegen die Konstruktionsdateien, Druckdaten und die WLED-Einrichtung zum Nachbauen und Weiterentwickeln.
 
-Die tatsächlichen GPIOs, WLED-Version, Strombegrenzung und Tasteraktionen werden noch anhand eines fertig aufgebauten Exemplars dokumentiert.
+Das gemeinsame Projektpaket, das Druckarchiv und die WLED-Quellcode-Ergänzung stehen im Ordner [`pakete/`](pakete). Alle drei ZIP-Dateien in denselben Ordner entpacken; der enthaltene Dateikatalog dokumentiert die Prüfsummen.
 
-## CAD-Dateien
+## Das steckt drin
 
-Aktueller Export: wiederhergestelltes Fusion-Dokument `Wuerfel_R6_Dritte_Deckkappe (~recovered)`, zugehörige Dokumentversion 7, exportiert am 5. Dezember 2026. Der Export enthält den geöffneten Wiederherstellungsstand einschließlich seiner noch nicht als neue Cloud-Version gespeicherten Änderungen.
+| Bestandteil | Ausführung |
+| --- | --- |
+| Controller | ESP32-C3 Super Mini, USB-C, 4 MB Flash |
+| Lichtquelle | Ein SK6812-RGBW-Streifen mit 5 LEDs |
+| Bedienung | Kleiner Taster, im CAD als 6 × 6-mm-Taster referenziert |
+| Firmware | WLED 16.0.1, mit 12 gespeicherten Lichtstimmungen |
+| Anschlüsse | LED-Daten an GPIO3; Taster an GPIO4 gegen GND |
+| Versorgung | USB-C / 5 V, gemeinsame Masse für Controller und Streifen |
+| Gehäuse | Base, innere ESP-Abdeckung „Mitte“, Diffusor und Deckel mit Druckstift |
+| Drucker im Projekt | Bambu Lab P1S mit 0,4-mm-ObXidian-HF-Düse |
+| Druckmaterial im Master-Projekt | Schwarzes PLA Matte für Gehäuseteile, transparentes PETG für den Diffusor |
+
+Die Hardwarewerte wurden aus der aktiven WLED-Master-Sicherung übernommen. Die eingestellte Strombegrenzung beträgt 850 mA; das ist keine Verbrauchsmessung.
+
+**Projektseiten:** [GitHub](https://github.com/poschtler/adventskalender-wled-2026) · [MakerWorld mit Druckprofil](https://makerworld.com/de/models/3753369-wled-light-esp32-c3#profileId-4319032)
+
+## Nachbauen
+
+1. Das [Bambu-Studio-Projekt](druck/Advenskalender_Master_korrigiert.3mf) öffnen und die [Druckhinweise](druck/README.md) lesen. Für andere Slicer gibt es vier einzelne [STL-Dateien](druck/STL).
+2. Mit dem [Anschlussplan](elektronik/README.md) und der [Montageanleitung mit Fotos](docs/montage.md) die Elektronik und das Gehäuse zusammenbauen.
+3. WLED installieren und die [Konfiguration sowie Lichtstimmungen](wled/README.md) einspielen. Der vollständige WLED-Quellcode und die offizielle Firmware sind ebenfalls enthalten.
+4. Die [Bedienungsanleitung](docs/bedienung.md) und die [bebilderte Kurzanleitung](docs/WLED_Kurzanleitung_aktuell.png) erklären die Steuerung. Für mehrere gleich aufgebaute Lampen gibt es den [Serienflasher für macOS](flasher/README.md).
+
+## CAD zum Anpassen
 
 | Bauteil | Fusion | STEP |
 | --- | --- | --- |
 | Base | [F3D](cad/Fusion/01_Base.f3d) | [STEP](cad/STEP/01_Base.step) |
-| Kappe / Diffusor | [F3D](cad/Fusion/02_Kappe_Diffusor.f3d) | [STEP](cad/STEP/02_Kappe_Diffusor.step) |
-| Deckkappe mit Druckstift | [F3D](cad/Fusion/03_Deckkappe_mit_Druckstift.f3d) | [STEP](cad/STEP/03_Deckkappe_mit_Druckstift.step) |
-| Zusätzlicher Innenkörper, im Modell „Body1“ | [F3D](cad/Fusion/04_Zusatzkoerper_Body1.f3d) | [STEP](cad/STEP/04_Zusatzkoerper_Body1.step) |
+| Diffusor | [F3D](cad/Fusion/02_Kappe_Diffusor.f3d) | [STEP](cad/STEP/02_Kappe_Diffusor.step) |
+| Deckel mit Druckstift | [F3D](cad/Fusion/03_Deckkappe_mit_Druckstift.f3d) | [STEP](cad/STEP/03_Deckkappe_mit_Druckstift.step) |
+| Mitte / innere ESP-Abdeckung, im CAD „Body1“ | [F3D](cad/Fusion/04_Zusatzkoerper_Body1.f3d) | [STEP](cad/STEP/04_Zusatzkoerper_Body1.step) |
 | Komplette Baugruppe mit Elektronikreferenzen | [F3D](cad/Fusion/Adventskalender_R6_v7_Komplett_mit_Referenzen.f3d) | [STEP](cad/STEP/Adventskalender_R6_v7_Komplett_mit_Referenzen.step) |
 
-Die komplette Fusion-Datei enthält 352 Timeline-Einträge und 105 Benutzerparameter. Die ersten drei Einzelteile besitzen ebenfalls eine eigene exportierte Konstruktionshistorie. Der zusätzliche Innenkörper ist als unabhängige Volumengeometrie exportiert.
+Die komplette Fusion-Datei enthält die Konstruktionshistorie und 105 Benutzerparameter. ESP- und Tastermodelle dienen zur Einbaukontrolle und werden nicht gedruckt. Hinweise zum geprüften Exportstand stehen im [CAD-Prüfbericht](docs/cad-pruefung.json).
 
-Die Elektronikreferenzen der kompletten Baugruppe dienen zur Einbaukontrolle und werden nicht gedruckt. Ein fertig geprüftes STL-/3MF-Druckpaket folgt. Die in früheren Projektständen vorhandenen Druckprofile sind kein Nachweis für die Druckbarkeit dieses aktuellen Exports.
+## Entwurf, Quellen und Lizenz
 
-## Prüfung und Stand
+Entwurf und Projekt: **Jonathan Post**, entwickelt mit Unterstützung von ChatGPT und Fusion MCP. Die eigenen Projektbeiträge stehen unter [CC BY 4.0](LICENSE): Du darfst sie verändern und kommerziell nutzen, wenn du Jonathan Post nennst und die Lizenzbedingungen einhältst.
 
-Alle zehn CAD-Dateien wurden erneut in Fusion importiert. Die vier Einzelteile enthalten jeweils einen geschlossenen Volumenkörper; die vollständige Baugruppe enthält neun Körper einschließlich ESP- und Tasterreferenzen.
-
-Die F3D-Exporte stimmen im durchgeführten Vergleich von Körperzahl, präziser Bounding Box und Volumen mit dem geöffneten Original überein. Beim STEP-Rückimport wurden bei der Diffusorkappe bis zu ca. 0,00654 mm Unterschied an der Bounding Box und ca. 0,216 % Volumenunterschied gemessen. Der [Prüfbericht](docs/cad-pruefung.json) enthält die Einzelwerte.
-
-Im Quellmodell meldet Fusion bei `Chamfer2` einen nicht gesunden Feature-Status ohne erklärenden Meldungstext. Export und Rückimport funktionieren. Ein Probedruck und ein dokumentierter Funktionstest bleiben für das Druckprofil erforderlich.
-
-## Nachbau und Inbetriebnahme
-
-Siehe [Montage und offene Angaben](docs/montage.md). Die offizielle [WLED-Kurzanleitung](https://kno.wled.ge/basics/getting-started/) und der [WLED-Installer](https://install.wled.me/) erklären die Firmware-Einrichtung. Für das Board muss eine passende ESP32-C3-Firmware gewählt werden.
-
-## Entstehung, Quellen und Lizenz
-
-Entwurf und Projekt: Jonathan Post. Entwickelt mit Unterstützung von ChatGPT und der Fusion-MCP-Schnittstelle.
-
-Die eigenen CAD-, Druck- und Dokumentationsdaten dieses Projekts stehen unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Bearbeitung und kommerzielle Nutzung sind bei korrekter Namensnennung und Einhaltung der Lizenz erlaubt. Siehe [LICENSE](LICENSE).
-
-Das eingebundene ESP32-C3-Referenzmodell stammt von [GrabCAD](https://grabcad.com/library/esp32-c3-super-mini-3) und ist von dieser Lizenzvergabe ausgenommen. Weitere Quellen und Abgrenzungen stehen in [THIRD_PARTY.md](THIRD_PARTY.md).
+WLED steht unter seiner eigenen [EUPL-Lizenz](wled/upstream/LICENSE-WLED.txt). Das ESP32-C3-Referenzmodell stammt von GrabCAD. Die Herkunft der Referenzen und der Lampen, die als Inspiration dienten, ist in [THIRD_PARTY.md](THIRD_PARTY.md) aufgeführt.

@@ -1,0 +1,28 @@
+{
+  "project": "Adventskalender-Licht mit ESP32-C3 und WLED",
+  "author": "Jonathan Post",
+  "github": "https://github.com/poschtler/adventskalender-wled-2026",
+  "makerworld": "https://makerworld.com/de/models/3753369-wled-light-esp32-c3#profileId-4319032",
+  "controller": "ESP32-C3 Super Mini",
+  "flash_mb": 4,
+  "supply": "USB-C / 5 V",
+  "led_strip": {
+    "type": "SK6812 RGBW",
+    "led_count": 5,
+    "data_gpio": 3
+  },
+  "button": {
+    "gpio": 4,
+    "connection": "GND",
+    "pull_up": true,
+    "short_press": "Nächste Lichtstimmung",
+    "long_press": "Ein/Aus",
+    "double_press": "Warmweiß"
+  },
+  "wled_version": "16.0.1",
+  "scene_count": 12,
+  "electronics_cost_target_eur": 3,
+  "cost_target_is_verified": false,
+  "own_contributions_license": "CC-BY-4.0",
+  "wled_license": "EUPL-1.2-or-later"
+}

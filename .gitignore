@@ -1,0 +1,15 @@
+/exports/
+/vorbereitung/
+.DS_Store
+*.bin
+*.command
+!flasher/*.command
+!wled/firmware/WLED_16.0.1_ESP32-C3.bin
+/flasher/local-config.json
+/flasher/images/
+/pictures/
+/3d_print/*.bbl
+/3d_print/*.gcode
+/result.json
+.venv/
+__pycache__/
